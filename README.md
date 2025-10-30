@@ -7,6 +7,8 @@ It detects feelings such as **joy, sadness, anger, fear, love, and surprise**, d
 
 The goal: make technology **emotionally intelligent**, simple, and accessible.
 
+https://kaleprabhat24-emotisense-app-ggfmii.streamlit.app/
+
 ---
 
 ## ✨ Features
@@ -90,10 +92,7 @@ Then open the local URL (usually `http://localhost:8501`).
 
 ## 🎨 UI Preview (Concept)
 
-<p align="center">
-  <img src="https://github.com/<your-username>/EmotiSense/assets/preview.png" alt="EmotiSense Preview" width="80%">
-</p>
-
+https://kaleprabhat24-emotisense-app-ggfmii.streamlit.app/
 > *A calm gradient interface with live emotion charts and clean typography.*
 
 ---
